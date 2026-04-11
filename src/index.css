@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-inter: 'Inter', sans-serif;
+    --font-space: 'Space Grotesk', sans-serif;
+
+    --background: 210 20% 7%;
+    --foreground: 180 10% 94%;
+    --card: 210 18% 10%;
+    --card-foreground: 180 10% 94%;
+    --popover: 210 18% 10%;
+    --popover-foreground: 180 10% 94%;
+    --primary: 168 38% 54%;
+    --primary-foreground: 210 20% 7%;
+    --secondary: 210 14% 14%;
+    --secondary-foreground: 180 10% 94%;
+    --muted: 210 14% 14%;
+    --muted-foreground: 210 10% 55%;
+    --accent: 168 38% 54%;
+    --accent-foreground: 210 20% 7%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 210 12% 18%;
+    --input: 210 12% 18%;
+    --ring: 168 38% 54%;
+    --chart-1: 168 38% 54%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --radius: 0.75rem;
+    --sidebar-background: 210 18% 10%;
+    --sidebar-foreground: 180 10% 94%;
+    --sidebar-primary: 168 38% 54%;
+    --sidebar-primary-foreground: 210 20% 7%;
+    --sidebar-accent: 210 14% 14%;
+    --sidebar-accent-foreground: 180 10% 94%;
+    --sidebar-border: 210 12% 18%;
+    --sidebar-ring: 168 38% 54%;
+  }
+
+  .dark {
+    --background: 210 20% 7%;
+    --foreground: 180 10% 94%;
+    --card: 210 18% 10%;
+    --card-foreground: 180 10% 94%;
+    --popover: 210 18% 10%;
+    --popover-foreground: 180 10% 94%;
+    --primary: 168 38% 54%;
+    --primary-foreground: 210 20% 7%;
+    --secondary: 210 14% 14%;
+    --secondary-foreground: 180 10% 94%;
+    --muted: 210 14% 14%;
+    --muted-foreground: 210 10% 55%;
+    --accent: 168 38% 54%;
+    --accent-foreground: 210 20% 7%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 210 12% 18%;
+    --input: 210 12% 18%;
+    --ring: 168 38% 54%;
+    --chart-1: 168 38% 54%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+    --sidebar-background: 210 18% 10%;
+    --sidebar-foreground: 180 10% 94%;
+    --sidebar-primary: 168 38% 54%;
+    --sidebar-primary-foreground: 210 20% 7%;
+    --sidebar-accent: 210 14% 14%;
+    --sidebar-accent-foreground: 180 10% 94%;
+    --sidebar-border: 210 12% 18%;
+    --sidebar-ring: 168 38% 54%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: hsl(210, 20%, 7%);
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(210, 12%, 22%);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(210, 12%, 30%);
+}

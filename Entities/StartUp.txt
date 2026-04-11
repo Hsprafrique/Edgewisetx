@@ -1,0 +1,28 @@
+{
+  "name": "Startup",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "title": "Name"
+    },
+    "tagline": {
+      "type": "string",
+      "title": "Tagline"
+    },
+    "description": {
+      "type": "string",
+      "title": "Description"
+    },
+    "category": {
+      "type": "string",
+      "title": "Category",
+      "enum": [
+        "Fintech",
+        "EdTech",
+        "SaaS",
+        "E-commerce",
+        "HealthTech",
+        "AI",
+        "Other"
+ 

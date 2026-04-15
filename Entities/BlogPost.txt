@@ -1,0 +1,38 @@
+{
+  "name": "BlogPost",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "title": "Title"
+    },
+    "excerpt": {
+      "type": "string",
+      "title": "Excerpt"
+    },
+    "content": {
+      "type": "string",
+      "title": "Content"
+    },
+    "image_url": {
+      "type": "string",
+      "title": "Image URL"
+    },
+    "author": {
+      "type": "string",
+      "title": "Author"
+    },
+    "published_date": {
+      "type": "string",
+      "title": "Published Date"
+    },
+    "slug": {
+      "type": "string",
+      "title": "Slug"
+    }
+  },
+  "required": [
+    "title",
+    "excerpt"
+  ]
+}

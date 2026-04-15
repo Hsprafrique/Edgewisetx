@@ -1,0 +1,28 @@
+{
+  "name": "Job",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "title": "Title"
+    },
+    "company": {
+      "type": "string",
+      "title": "Company"
+    },
+    "location": {
+      "type": "string",
+      "title": "Location"
+    },
+    "salary_range": {
+      "type": "string",
+      "title": "Salary Range"
+    },
+    "type": {
+      "type": "string",
+      "title": "Type",
+      "enum": [
+        "Remote",
+        "Hybrid",
+        "On-site"
+ 

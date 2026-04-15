@@ -1,0 +1,38 @@
+{
+  "name": "Community",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "title": "Name"
+    },
+    "description": {
+      "type": "string",
+      "title": "Description"
+    },
+    "category": {
+      "type": "string",
+      "title": "Category",
+      "enum": [
+        "Education",
+        "Creators",
+        "Startups",
+        "Professional Bodies",
+        "Tech",
+        "Business",
+        "Health",
+        "Arts"
+      ]
+    },
+    "image_url": {
+      "type": "string",
+      "title": "Image URL"
+    },
+    "member_count": {
+      "type": "number",
+      "title": "Member Count"
+    },
+    "online_count": {
+      "type": "number",
+      "title": "Online Count"
+ 
